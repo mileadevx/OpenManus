@@ -11,7 +11,7 @@ jobs:
       actions: read
       contents: read
     name: Display and label top issues
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     if: github.repository == 'FoundationAgents/OpenManus'
     steps:
       - name: Run top issues action
